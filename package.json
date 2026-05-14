@@ -1,0 +1,17 @@
+{
+  "name": "nuxt-content-global-virtual-store-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.13.0",
+    "nuxt": "^4.4.5",
+    "vue": "^3.5.33",
+    "vue-router": "^5.0.6"
+  },
+  "packageManager": "pnpm@11.1.2"
+}
